@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "94484965586",
+    "project_id": "aqua-6aeae",
+    "storage_bucket": "aqua-6aeae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:94484965586:android:d1aea08d9ce53c5c4aa50b",
+        "android_client_info": {
+          "package_name": "com.example.aquasentinel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKm8_jKzgWy9XoAWhRvosrvVm0sWd1pOU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
